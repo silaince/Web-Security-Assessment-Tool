@@ -1,0 +1,28 @@
+{
+    "Insecure Page": {
+        "headers": {
+            "Content-Security-Policy": "MISSING",
+            "Strict-Transport-Security": "MISSING",
+            "X-Content-Type-Options": "MISSING",
+            "X-Frame-Options": "MISSING",
+            "Referrer-Policy": "MISSING"
+        },
+        "score": 0
+    },
+    "Secure Page": {
+        "headers": {
+            "Content-Security-Policy": "PRESENT",
+            "Strict-Transport-Security": "MISSING",
+            "X-Content-Type-Options": "PRESENT",
+            "X-Frame-Options": "PRESENT",
+            "Referrer-Policy": "MISSING"
+        },
+        "score": 60
+    },
+    "SSL/TLS Certificate": {
+        "status": "VALID",
+        "expiration_date": "2027-02-23",
+        "remaining_days": 56,
+        "issuer": "Cloudflare TLS Issuing ECC CA 3"
+    }
+}

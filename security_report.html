@@ -1,0 +1,162 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Web Security Assessment Report</title>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f4f4;
+                padding: 30px;
+            }
+
+            h1 {
+                text-align: center;
+                color: #222;
+            }
+
+            .container {
+                background: white;
+                padding: 20px;
+                margin: 20px auto;
+                max-width: 900px;
+                border-radius: 10px;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+            th, td {
+                padding: 12px;
+                border: 1px solid #ddd;
+                text-align: left;
+            }
+
+            th {
+                background-color: #333;
+                color: white;
+            }
+
+            .present {
+                color: green;
+                font-weight: bold;
+            }
+
+            .missing {
+                color: red;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h1>Web Security Assessment Report</h1>
+    
+        <div class="container">
+
+            <h2>SSL/TLS Certificate Analysis</h2>
+
+            <p><strong>Status:</strong> VALID</p>
+
+            <p><strong>Expiration Date:</strong>
+            2027-02-23</p>
+
+            <p><strong>Remaining Days:</strong>
+            56</p>
+
+            <p><strong>Issuer:</strong>
+            Cloudflare TLS Issuing ECC CA 3</p>
+
+        </div>
+        
+        <div class="container">
+
+            <h2>Insecure Page</h2>
+
+            <h3>Security Score: 0/100</h3>
+
+            <table>
+
+                <tr>
+                    <th>Security Header</th>
+                    <th>Status</th>
+                </tr>
+        
+                <tr>
+                    <td>Content-Security-Policy</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+                <tr>
+                    <td>Strict-Transport-Security</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+                <tr>
+                    <td>X-Content-Type-Options</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+                <tr>
+                    <td>X-Frame-Options</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+                <tr>
+                    <td>Referrer-Policy</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+            </table>
+
+        </div>
+        
+        <div class="container">
+
+            <h2>Secure Page</h2>
+
+            <h3>Security Score: 60/100</h3>
+
+            <table>
+
+                <tr>
+                    <th>Security Header</th>
+                    <th>Status</th>
+                </tr>
+        
+                <tr>
+                    <td>Content-Security-Policy</td>
+                    <td class="present">PRESENT</td>
+                </tr>
+            
+                <tr>
+                    <td>Strict-Transport-Security</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+                <tr>
+                    <td>X-Content-Type-Options</td>
+                    <td class="present">PRESENT</td>
+                </tr>
+            
+                <tr>
+                    <td>X-Frame-Options</td>
+                    <td class="present">PRESENT</td>
+                </tr>
+            
+                <tr>
+                    <td>Referrer-Policy</td>
+                    <td class="missing">MISSING</td>
+                </tr>
+            
+            </table>
+
+        </div>
+        
+    </body>
+    </html>
+    
